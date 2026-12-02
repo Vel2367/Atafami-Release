@@ -151,6 +151,36 @@
       145,
       102,
       25
+    ],
+    "LogoTop": [
+      40,
+      63,
+      70
+    ],
+    "LogoBottom": [
+      39,
+      113,
+      129
+    ],
+    "LogoPrimary": [
+      57,
+      142,
+      157
+    ],
+    "LogoSecondary": [
+      104,
+      177,
+      183
+    ],
+    "LogoDepth": [
+      169,
+      201,
+      207
+    ],
+    "LogoBevel": [
+      107,
+      154,
+      166
     ]
   },
   "Background": "daydream.jpg",

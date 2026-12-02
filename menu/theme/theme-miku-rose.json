@@ -151,6 +151,36 @@
       145,
       102,
       25
+    ],
+    "LogoTop": [
+      74,
+      45,
+      83
+    ],
+    "LogoBottom": [
+      164,
+      68,
+      151
+    ],
+    "LogoPrimary": [
+      207,
+      113,
+      171
+    ],
+    "LogoSecondary": [
+      95,
+      163,
+      175
+    ],
+    "LogoDepth": [
+      208,
+      174,
+      210
+    ],
+    "LogoBevel": [
+      169,
+      122,
+      174
     ]
   },
   "Background": "miku.jpg",

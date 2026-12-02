@@ -151,6 +151,36 @@
       230,
       188,
       112
+    ],
+    "LogoTop": [
+      255,
+      244,
+      247
+    ],
+    "LogoBottom": [
+      247,
+      64,
+      77
+    ],
+    "LogoPrimary": [
+      247,
+      64,
+      77
+    ],
+    "LogoSecondary": [
+      129,
+      102,
+      196
+    ],
+    "LogoDepth": [
+      75,
+      35,
+      48
+    ],
+    "LogoBevel": [
+      160,
+      95,
+      118
     ]
   },
   "Background": "acheron.jpg",
